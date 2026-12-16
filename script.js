@@ -1,4 +1,4 @@
-const $=i=>document.getElementById(i),im={batom:"img/foto1.jpg",gloss:"img/foto9.jpg",paleta:"img/foto10.jpg",base:"img/foto11.jpg",pincel:"img/foto12.jpg",perfume:"img/foto13.jpg"};
+const $=i=>document.getElementById(i),im={batom:"foto1.jpg",gloss:"foto9.jpg",paleta:"foto10.jpg",base:"foto11.jpg",pincel:"foto12.jpg",perfume:"foto13.jpg"};
 const P=[["Batom Imperial","batom"],["Gloss Volumizador Imperial","gloss"],["Paleta de Sombras Imperial","paleta"],["Base Líquida Imperial","base"],["Kabuki Essentials","pincel"],["Almanara Sheba Essence","perfume"]],S=new Set;
 const d=Math.ceil((new Date(new Date().getFullYear(),11,25)-new Date)/864e5);
 $('dias').textContent=d>0&&d<60?'Faltam poucos dias para o Natal. Sua lista já está pronta?':'Sua lista de desejos começa aqui.';
